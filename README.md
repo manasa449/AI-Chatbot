@@ -70,3 +70,13 @@ streamlit run app.py
 - Session state management
 - AI application development using Streamlit
 
+## 📸 Project Screenshots
+
+### Chatbot Interface
+
+![Chatbot Interface](chatbot-interface.png)
+
+### AI Response Generation
+
+![AI Response](chatbot-response.png)
+
