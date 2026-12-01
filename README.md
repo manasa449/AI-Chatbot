@@ -74,9 +74,9 @@ streamlit run app.py
 
 ### Chatbot Interface
 
-![Chatbot Interface](chatbot-interface.png)
+![Chatbot Interface](Screenshot 2026-12-01 202917.png)
 
 ### AI Response Generation
 
-![AI Response](chatbot-response.png)
+![AI Response]()
 
