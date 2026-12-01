@@ -78,5 +78,5 @@ streamlit run app.py
 
 ### AI Response Generation
 
-![AI Response]()
-
+![AI Response](Screenshot 2026-12-01 203003.png)
+![AI Response](
